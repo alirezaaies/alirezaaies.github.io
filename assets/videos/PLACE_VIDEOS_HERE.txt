@@ -1,0 +1,12 @@
+Place project demo video files (.mp4) in this folder, e.g.:
+
+    assets/videos/project-1-demo.mp4
+
+Then reference the file in the `video` field of the matching project
+object in script.js, and provide a `poster` thumbnail image in
+assets/projects/ so the video has a preview frame before it is played.
+
+Keep videos short and compressed (a few MB, H.264 .mp4 is the safest
+format for browser support) so the site stays fast to load. Videos are
+only fetched when the visitor opens a project page and presses play —
+they are never auto-loaded on page load.

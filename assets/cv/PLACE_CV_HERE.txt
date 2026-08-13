@@ -1,0 +1,14 @@
+Place your résumé/CV file here, named exactly:
+
+    CV.pdf
+
+so the final path is:
+
+    assets/cv/CV.pdf
+
+The "Download CV" buttons on the site link to this path automatically.
+Until this file exists, the site detects it is missing and shows a
+"CV coming soon" message instead of a broken download link.
+
+You can delete this text file once CV.pdf has been added (it is not
+required for the site to work).

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title id="page-title">Project — [Your Name]</title>
+    <meta name="description" content="Project details.">
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script>
+        (function () {
+            var saved = localStorage.getItem('theme');
+            if (saved === 'dark' || saved === 'light') {
+                document.documentElement.setAttribute('data-theme', saved);
+            }
+        })();
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- =============================================================
+         HEADER / NAVIGATION
+         This page reuses the same header as index.html. Links point
+         back to sections on the home page.
+         ============================================================= -->
+    <header class="site-header">
+        <nav class="nav container" aria-label="Primary">
+            <a href="index.html#home" class="nav__brand">[Your Name]</a>
+
+            <ul class="nav__list" id="nav-list">
+                <li><a href="index.html#home" class="nav__link">Home</a></li>
+                <li><a href="index.html#about" class="nav__link">About</a></li>
+                <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+                <li><a href="index.html#skills" class="nav__link">Skills</a></li>
+                <li><a href="index.html#projects" class="nav__link is-active">Projects</a></li>
+                <li><a href="index.html#research" class="nav__link">Research</a></li>
+                <li><a href="index.html#cv" class="nav__link">CV</a></li>
+                <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+            </ul>
+
+            <div class="nav__actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+                    <svg class="icon icon--sun" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M4.6 4.6l1.85 1.85M17.55 17.55l1.85 1.85M2.5 12h2.6M18.9 12h2.6M4.6 19.4l1.85-1.85M17.55 6.45l1.85-1.85"/></svg>
+                    <svg class="icon icon--moon" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z"/></svg>
+                </button>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile-panel">
+                    <svg class="icon icon--menu" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg>
+                    <svg class="icon icon--close" viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+                </button>
+            </div>
+        </nav>
+
+        <div class="nav__mobile-panel" id="nav-mobile-panel">
+            <a href="index.html#home" class="nav__mobile-link">Home</a>
+            <a href="index.html#about" class="nav__mobile-link">About</a>
+            <a href="index.html#experience" class="nav__mobile-link">Experience</a>
+            <a href="index.html#skills" class="nav__mobile-link">Skills</a>
+            <a href="index.html#projects" class="nav__mobile-link">Projects</a>
+            <a href="index.html#research" class="nav__mobile-link">Research</a>
+            <a href="index.html#cv" class="nav__mobile-link">CV</a>
+            <a href="index.html#contact" class="nav__mobile-link">Contact</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section section--tight-bottom">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a class="text-link" href="index.html#projects">&larr; All Projects</a>
+                </nav>
+
+                <!-- Populated by script.js based on the ?slug= in the URL -->
+                <div id="project-content">
+                    <p class="eyebrow">Loading…</p>
+                </div>
+
+                <!-- Shown instead of #project-content if the slug doesn't match
+                     any entry in the projects array. -->
+                <div id="project-not-found" class="empty-state empty-state--hidden">
+                    <p>This project could not be found.</p>
+                    <p class="empty-state__action"><a class="text-link" href="index.html#projects">Back to all projects</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =============================================================
+         FOOTER
+         ============================================================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <p class="footer__brand">[Your Name]</p>
+                    <p class="footer__tagline">AI Researcher · ML Engineer · Computer Vision · Embedded AI</p>
+                </div>
+                <div class="footer__links">
+                    <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://scholar.google.com/citations?user=yourid" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                    <a href="mailto:your.email@example.com">Email</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© <span id="footer-year">2026</span> [Your Name]. All rights reserved.</span>
+                <span>Built with HTML, CSS &amp; vanilla JavaScript.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

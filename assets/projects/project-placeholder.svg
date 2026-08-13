@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="projTitle">
+  <title id="projTitle">Project preview placeholder</title>
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5b6462"/>
+      <stop offset="100%" stop-color="#454c4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#pbg)"/>
+  <g stroke="#cfd6d4" stroke-width="2" opacity="0.55">
+    <path d="M40 40 L40 90" />
+    <path d="M40 40 L90 40" />
+    <path d="M760 40 L760 90" />
+    <path d="M760 40 L710 40" />
+    <path d="M40 410 L40 360" />
+    <path d="M40 410 L90 410" />
+    <path d="M760 410 L760 360" />
+    <path d="M760 410 L710 410" />
+  </g>
+  <g transform="translate(400,225)" opacity="0.85">
+    <circle r="34" fill="none" stroke="#e3e8e7" stroke-width="3"/>
+    <circle cx="-11" cy="-9" r="7" fill="#e3e8e7"/>
+    <path d="M-34 20 L-10 -4 L14 18 L34 -6" fill="none" stroke="#e3e8e7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
